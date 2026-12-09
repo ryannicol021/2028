@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2028 Presidential Election Tracker</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 28px 24px 50px;
+    background: #f5f6f8;
+    color: #20232a;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+
+  h1 {
+    font-size: clamp(25px, 4vw, 38px);
+    margin: 0 0 9px;
+    letter-spacing: -1px;
+  }
+
+  .subtitle {
+    color: #707783;
+    font-size: 14px;
+  }
+
+  .parties {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 1250px;
+    margin: 0 auto;
+    align-items: start;
+  }
+
+  .party {
+    background: white;
+    border-radius: 14px;
+    padding: 22px;
+    min-width: 0;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.045);
+  }
+
+  .party h2 {
+    text-align: center;
+    font-size: 23px;
+    margin: 0 0 23px;
+    padding-bottom: 13px;
+    border-bottom: 3px solid;
+  }
+
+  .democrats h2 {
+    color: #2459b3;
+    border-color: #2459b3;
+  }
+
+  .republicans h2 {
+    color: #bb3030;
+    border-color: #bb3030;
+  }
+
+  .candidates {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 12px;
+    row-gap: 25px;
+  }
+
+  .candidate {
+    min-width: 0;
+    text-align: center;
+  }
+
+  .portrait {
+    width: min(100%, 135px);
+    aspect-ratio: 1 / 1;
+    display: block;
+    margin: 0 auto 9px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 33.333%;
+    background: #e5e7eb;
+  }
+
+  .candidate-name {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
+  .candidate-position {
+    color: #707783;
+    font-size: 12px;
+    line-height: 1.35;
+    margin-top: 4px;
+    overflow-wrap: anywhere;
+  }
+
+  .status-yes {
+    filter: saturate(100%) brightness(100%);
+  }
+
+  .status-maybe {
+    filter: saturate(50%) brightness(80%);
+  }
+
+  .status-no {
+    filter: saturate(0%) brightness(50%);
+  }
+
+  .empty {
+    text-align: center;
+    color: #9ca3af;
+    font-size: 14px;
+    padding: 20px 0;
+    grid-column: 1 / -1;
+  }
+
+  .error {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 14px;
+    color: #a32222;
+    background: #feecec;
+    border-radius: 8px;
+    display: none;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #9ca3af;
+    font-size: 12px;
+  }
+
+  @media (max-width: 650px) {
+    body {
+      padding: 22px 12px 35px;
+    }
+
+    .parties {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .party {
+      padding: 18px 12px;
+    }
+
+    .candidates {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 8px;
+      row-gap: 22px;
+    }
+
+    .portrait {
+      width: min(100%, 115px);
+    }
+
+    .candidate-name {
+      font-size: 14px;
+    }
+
+    .candidate-position {
+      font-size: 11px;
+    }
+  }
+
+  @media (min-width: 1000px) {
+    .candidates {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>2028 Presidential Election Tracker</h1>
+  <div class="subtitle">
+    Tracking the potential candidates for the 2028 election
+  </div>
+</header>
+
+<div id="error" class="error"></div>
+
+<main class="parties">
+
+  <section class="party democrats">
+    <h2>Democrats</h2>
+    <div id="democrats" class="candidates">
+      <div class="empty">Loading candidates...</div>
+    </div>
+  </section>
+
+  <section class="party republicans">
+    <h2>Republicans</h2>
+    <div id="republicans" class="candidates">
+      <div class="empty">Loading candidates...</div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  2028 Presidential Election Tracker
+</footer>
+
+<script>
+  // Read CSV while supporting quoted commas and escaped quotes.
+  function parseCSV(text) {
+    const rows = [];
+    let row = [];
+    let field = "";
+    let quoted = false;
+
+    for (let i = 0; i < text.length; i++) {
+      const char = text[i];
+      const next = text[i + 1];
+
+      if (char === '"' && quoted && next === '"') {
+        field += '"';
+        i++;
+      } else if (char === '"') {
+        quoted = !quoted;
+      } else if (char === ',' && !quoted) {
+        row.push(field.trim());
+        field = "";
+      } else if ((char === '\n' || char === '\r') && !quoted) {
+        if (char === '\r' && next === '\n') i++;
+        row.push(field.trim());
+        if (row.some(value => value !== "")) rows.push(row);
+        row = [];
+        field = "";
+      } else {
+        field += char;
+      }
+    }
+
+    row.push(field.trim());
+    if (row.some(value => value !== "")) rows.push(row);
+
+    if (!rows.length) return [];
+
+    const headers = rows[0].map(h =>
+      h.replace(/^\uFEFF/, "").trim()
+    );
+
+    return rows.slice(1).map(values => {
+      const candidate = {};
+
+      headers.forEach((header, index) => {
+        candidate[header] = values[index] || "";
+      });
+
+      return candidate;
+    });
+  }
+
+  // Create an individual candidate portrait and label.
+  function createCandidate(candidate) {
+    const card = document.createElement("article");
+    card.className = "candidate";
+
+    const status = candidate.Status.trim().toLowerCase();
+
+    const image = document.createElement("img");
+    image.className = "portrait";
+
+    if (status === "yes") {
+      image.classList.add("status-yes");
+    } else if (status === "maybe") {
+      image.classList.add("status-maybe");
+    } else if (status === "no") {
+      image.classList.add("status-no");
+    }
+
+    image.src = candidate.Image;
+    image.alt = candidate.Name;
+    image.loading = "lazy";
+
+    // Precisely position the square crop one-third down
+    // the original vertical image.
+    image.addEventListener("load", () => {
+      const w = image.naturalWidth;
+      const h = image.naturalHeight;
+
+      if (h > w) {
+        const cropPosition =
+          ((h / 3 - w / 2) / (h - w)) * 100;
+
+        const adjustedPosition = Math.max(
+          0,
+          Math.min(100, cropPosition)
+        );
+
+        image.style.objectPosition =
+          `center ${adjustedPosition}%`;
+      } else {
+        image.style.objectPosition = "center center";
+      }
+    });
+
+    image.onerror = () => {
+      image.removeAttribute("src");
+      image.alt = "Image unavailable";
+    };
+
+    const name = document.createElement("div");
+    name.className = "candidate-name";
+    name.textContent = candidate.Name;
+
+    const position = document.createElement("div");
+    position.className = "candidate-position";
+    position.textContent = candidate.Position;
+
+    card.append(image, name, position);
+
+    return card;
+  }
+
+  // Display candidates in Yes, Maybe, No order.
+  function displayCandidates(candidates, party, containerId) {
+    const container = document.getElementById(containerId);
+
+    // Preserve original CSV order within each status group.
+    const ordered = [
+      ...candidates.filter(c =>
+        c.Status.trim().toLowerCase() === "yes"
+      ),
+      ...candidates.filter(c =>
+        c.Status.trim().toLowerCase() === "maybe"
+      ),
+      ...candidates.filter(c =>
+        c.Status.trim().toLowerCase() === "no"
+      )
+    ];
+
+    container.innerHTML = "";
+
+    if (!ordered.length) {
+      container.innerHTML =
+        '<div class="empty">No candidates added yet.</div>';
+      return;
+    }
+
+    ordered.forEach(candidate => {
+      container.appendChild(createCandidate(candidate));
+    });
+  }
+
+  // Load the CSV and divide candidates by party.
+  async function loadCandidates() {
+    try {
+      const response = await fetch("./candidates.csv");
+
+      if (!response.ok) {
+        throw new Error("Could not find candidates.csv");
+      }
+
+      const csvText = await response.text();
+      const candidates = parseCSV(csvText);
+
+      const required = [
+        "Name", "Position", "Party", "Image", "Status"
+      ];
+
+      if (candidates.length === 0) {
+        throw new Error("The CSV contains no candidates.");
+      }
+
+      required.forEach(column => {
+        if (!(column in candidates[0])) {
+          throw new Error("Missing CSV column: " + column);
+        }
+      });
+
+      const democrats = candidates.filter(c =>
+        c.Party.trim().toLowerCase() === "democratic"
+      );
+
+      const republicans = candidates.filter(c =>
+        c.Party.trim().toLowerCase() === "republican"
+      );
+
+      displayCandidates(
+        democrats,
+        "Democratic",
+        "democrats"
+      );
+
+      displayCandidates(
+        republicans,
+        "Republican",
+        "republicans"
+      );
+
+    } catch (error) {
+      const errorBox = document.getElementById("error");
+
+      errorBox.style.display = "block";
+      errorBox.textContent = error.message;
+
+      document.getElementById("democrats").innerHTML =
+        '<div class="empty">Unable to load candidates.</div>';
+
+      document.getElementById("republicans").innerHTML =
+        '<div class="empty">Unable to load candidates.</div>';
+    }
+  }
+
+  loadCandidates();
+</script>
+
+</body>
+</html>

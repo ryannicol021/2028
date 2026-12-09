@@ -1,6 +1,12 @@
 Name,Position,Party,Image,Status
 Ossoff,Sen. (GA),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jon_Ossoff_Senate_Portrait_2021.jpg/1920px-Jon_Ossoff_Senate_Portrait_2021.jpg,Maybe
 Newsom,Fmr. Gov. (CA),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/500px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg,Maybe
-Buttigieg,Fmr. Sec. (IN),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pete_Buttigieg%2C_Secretary_of_Transportation.jpg/500px-Pete_Buttigieg%2C_Secretary_of_Transportation.jpg,Maybe
-Harris,Fmr. VP (CA),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kamala_Harris_Vice_Presidential_Portrait.jpg/500px-Kamala_Harris_Vice_Presidential_Portrait.jpg,Yes
-Ocasio-Cortez,Rep. (NY),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/1920px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg,No
+Buttigieg,Fmr. Sec.,Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pete_Buttigieg%2C_Secretary_of_Transportation.jpg/500px-Pete_Buttigieg%2C_Secretary_of_Transportation.jpg,Maybe
+Harris,Fmr. VP,Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kamala_Harris_Vice_Presidential_Portrait.jpg/500px-Kamala_Harris_Vice_Presidential_Portrait.jpg,Maybe
+Warnock,Sen. (GA),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Raphael_Warnock_official_photo.jpg/1920px-Raphael_Warnock_official_photo.jpg,Maybe
+Shapiro,Gov. (PA),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Gov._Shapiro.jpg/1920px-Gov._Shapiro.jpg,Maybe
+Beshear,Fmr. Gov. (KY),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Andy_Beshear_in_April_2026_%28cropped_2%29.jpg/1920px-Andy_Beshear_in_April_2026_%28cropped_2%29.jpg,Maybe
+El-Sayed,Sen. (MI),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_%28cropped%29.jpg/1920px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_%28cropped%29.jpg,Maybe
+Pritzker,Gov. (IL),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Governor_JB_Pritzker_Official_Portrait.jpg/1920px-Governor_JB_Pritzker_Official_Portrait.jpg,Maybe
+Khanna,Rep. (CA-17),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ro_Khanna%2C_official_portrait%2C_115th_Congress_%283x4%29.jpg/1920px-Ro_Khanna%2C_official_portrait%2C_115th_Congress_%283x4%29.jpg,Maybe
+Ocasio-Cortez,Rep. (NY-14),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/1920px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg,No

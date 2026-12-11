@@ -1,11 +1,11 @@
 Name,Position,Party,Image,Status
 Ossoff,Senator (GA),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jon_Ossoff_Senate_Portrait_2021.jpg/1920px-Jon_Ossoff_Senate_Portrait_2021.jpg,Maybe
-Newsom,Fmr. Governor (CA),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/500px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg,Maybe
+Newsom,Fmr. Gov. (CA),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg/500px-Governor_of_California_Gavin_Newsom_%28cropped_3x4%29.jpg,Maybe
 Buttigieg,Fmr. Sec.,Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pete_Buttigieg%2C_Secretary_of_Transportation.jpg/500px-Pete_Buttigieg%2C_Secretary_of_Transportation.jpg,Maybe
 Harris,Fmr. VP,Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kamala_Harris_Vice_Presidential_Portrait.jpg/500px-Kamala_Harris_Vice_Presidential_Portrait.jpg,Maybe
 Warnock,Senator (GA),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Raphael_Warnock_official_photo.jpg/1920px-Raphael_Warnock_official_photo.jpg,Maybe
 Shapiro,Governor (PA),Democratic,https://s7d9.scene7.com/is/image/statepa/headshot,Maybe
-Beshear,Fmr. Governor (KY),Democratic,https://governor.ky.gov/PublishingImages/Governor-Beshear_Official-Picture.jpg,Maybe
+Beshear,Fmr. Gov. (KY),Democratic,https://governor.ky.gov/PublishingImages/Governor-Beshear_Official-Picture.jpg,Maybe
 El-Sayed,Senator (MI),Democratic,https://pdsoros.org/wp-content/uploads/2024/12/1_2024.61-4.M.018-scaled-e1734448203395-737x1024.jpg,Maybe
 Pritzker,Governor (IL),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Governor_JB_Pritzker_Official_Portrait.jpg/1920px-Governor_JB_Pritzker_Official_Portrait.jpg,Maybe
 Khanna,Rep. (CA-17),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ro_Khanna%2C_official_portrait%2C_115th_Congress_%283x4%29.jpg/1920px-Ro_Khanna%2C_official_portrait%2C_115th_Congress_%283x4%29.jpg,Maybe
@@ -16,25 +16,25 @@ Talarico,Senator (TX),Democratic,https://www.thebench.org/wp-content/uploads/202
 Ocasio-Cortez,Rep. (NY-14),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/1920px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg,No
 Van Hollen,Senator (MD),Democratic,https://www.vanhollen.senate.gov/imo/media/image/official_photo.jpg,No
 Booker,Senator (NJ),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Cory_Booker%2C_official_portrait_%28119th_Congress%29.jpg/1920px-Cory_Booker%2C_official_portrait_%28119th_Congress%29.jpg,Maybe
-Whitmer,Fmr. Governor (MI),Democratic,https://www.michigan.gov/whitmer/-/media/Project/Websites/Whitmer/Images/About/Governor-Bio/GovWhitmerPortMaster_8x10.jpg,Maybe
+Whitmer,Fmr. Gov. (MI),Democratic,https://www.michigan.gov/whitmer/-/media/Project/Websites/Whitmer/Images/About/Governor-Bio/GovWhitmerPortMaster_8x10.jpg,Maybe
 Gallego,Senator (AZ),Democratic,https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Senator_Ruben_Gallego_Official_Portrait.jpg/1920px-Senator_Ruben_Gallego_Official_Portrait.jpg,Maybe
 Slotkin,Senator (MI),Democratic,https://upload.wikimedia.org/wikipedia/commons/3/3b/Elissa_Slotkin%2C_official_portrait%2C_116th_Congress.jpg,Maybe
 Smith,Commentator,Democratic,https://www.thewrap.com/wp-content/uploads/2026/08/Untitled-design-2026-08-17T192503.416.jpg,Maybe
 Vance,Vice President,Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg/1920px-March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_%28medium_crop%29_%282%29.jpg,Maybe
 Rubio,Sec. State,Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/1920px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg,Maybe
-DeSantis,Fmr. Governor (FL),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ron_DeSantis_official_photo.jpg/1920px-Ron_DeSantis_official_photo.jpg,Maybe
+DeSantis,Fmr. Gov. (FL),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ron_DeSantis_official_photo.jpg/1920px-Ron_DeSantis_official_photo.jpg,Maybe
 Carlson,Commentator,Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tucker_Carlson_%2854670577849%29_%28cropped_2%29.jpg/1920px-Tucker_Carlson_%2854670577849%29_%28cropped_2%29.jpg,Maybe
 McEntee,Fmr. Advisor,Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Updated_McEntee_%28cropped_2%29.png/1920px-Updated_McEntee_%28cropped_2%29.png,Maybe
 Cruz,Senator (TX),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ted_Cruz_official_116th_portrait_%283x4_cropped%29.jpg/1920px-Ted_Cruz_official_116th_portrait_%283x4_cropped%29.jpg,Maybe
 Massie,Fmr. Rep. (KY-04),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Massie_Thomas_119th_Congress_%28cropped_2%29.jpg/1920px-Massie_Thomas_119th_Congress_%28cropped_2%29.jpg,Maybe
 Hawley,Senator (MO),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Josh_Hawley_%28cropped%29%28b%29.jpg/1920px-Josh_Hawley_%28cropped%29%28b%29.jpg,Maybe
-Kemp,Fmr. Governor (GA),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Brian_Kemp_portrait%2C_2024_%28cropped%29_%28cropped%29.jpg/1920px-Brian_Kemp_portrait%2C_2024_%28cropped%29_%28cropped%29.jpg,Maybe
-Youngkin,Fmr. Governor (VA),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Youngkin_Governor_Portrait.jpg/1920px-Youngkin_Governor_Portrait.jpg,Maybe
+Kemp,Fmr. Gov. (GA),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Brian_Kemp_portrait%2C_2024_%28cropped%29_%28cropped%29.jpg/1920px-Brian_Kemp_portrait%2C_2024_%28cropped%29_%28cropped%29.jpg,Maybe
+Youngkin,Fmr. Gov. (VA),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Youngkin_Governor_Portrait.jpg/1920px-Youngkin_Governor_Portrait.jpg,Maybe
 Trump Jr.,Businessman,Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Donald_Trump%2C_Jr._%2855021618832%29_%28cropped_2%29.jpg/1920px-Donald_Trump%2C_Jr._%2855021618832%29_%28cropped_2%29.jpg,Maybe
 Paul,Senator (KY),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Rand_Paul_Portrait_%283x4_cropped%29.jpg/1920px-Rand_Paul_Portrait_%283x4_cropped%29.jpg,Maybe
 Kennedy,Senator (LA),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/John_N._Kennedy_official_portrait.jpg/1920px-John_N._Kennedy_official_portrait.jpg,Maybe
 Sanders,Governor (AR),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Governor_Sarah_Huckabee_Sanders_2026.jpg/1920px-Governor_Sarah_Huckabee_Sanders_2026.jpg,Maybe
-Haley,Fmr. Governor (SC),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Nikki_Haley_official_photo.jpg/1920px-Nikki_Haley_official_photo.jpg,No
+Haley,Fmr. Gov. (SC),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Nikki_Haley_official_photo.jpg/1920px-Nikki_Haley_official_photo.jpg,No
 Greene,Fmr. Rep. (GA-14),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Marjorie_Taylor_Greene_%28cropped%29.jpg/1920px-Marjorie_Taylor_Greene_%28cropped%29.jpg,Maybe
 Cotton,Senator (AR),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tom_Cotton_official_Senate_photo.jpg/1920px-Tom_Cotton_official_Senate_photo.jpg,Maybe
 Scott,Senator (SC),Republican,https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Tim_Scott_official_portrait.jpg/1920px-Tim_Scott_official_portrait.jpg,Maybe
